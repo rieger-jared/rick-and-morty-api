@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Earth (C-137)",
+    "type": "Planet",
+    "dimension": "Dimension C-137",
+    "created": "2017-11-10T12:00:00Z"
+  },
+  {
+    "id": 20,
+    "name": "Earth (Replacement Dimension)",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-11-10T12:05:00Z"
+  }
+]
+

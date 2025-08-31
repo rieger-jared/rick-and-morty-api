@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "name": "Rick Sanchez",
+    "status": "Alive",
+    "species": "Human",
+    "gender": "Male",
+    "originId": 1,
+    "locationId": 20,
+    "episodeIds": [1, 2, 3],
+    "created": "2017-11-04T18:48:46Z"
+  },
+  {
+    "id": 2,
+    "name": "Morty Smith",
+    "status": "Alive",
+    "species": "Human",
+    "gender": "Male",
+    "originId": 1,
+    "locationId": 20,
+    "episodeIds": [1, 2, 3],
+    "created": "2017-11-04T18:50:21Z"
+  }
+]
+

@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "Pilot",
+    "airDate": "December 2, 2013",
+    "episode": "S01E01",
+    "characterIds": [1, 2],
+    "created": "2017-11-10T12:56:33Z"
+  },
+  {
+    "id": 2,
+    "name": "Lawnmower Dog",
+    "airDate": "December 9, 2013",
+    "episode": "S01E02",
+    "characterIds": [1, 2],
+    "created": "2017-11-10T13:01:19Z"
+  }
+]
+
