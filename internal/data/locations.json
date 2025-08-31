@@ -4,17 +4,1873 @@
     "name": "Earth (C-137)",
     "type": "Planet",
     "dimension": "Dimension C-137",
-    "created": "2017-11-10T12:00:00Z"
+    "created": "2017-11-10T12:42:04.162Z",
+    "residentIds": [
+      38,
+      45,
+      71,
+      82,
+      83,
+      92,
+      112,
+      114,
+      116,
+      117,
+      120,
+      127,
+      155,
+      169,
+      175,
+      179,
+      186,
+      201,
+      216,
+      239,
+      271,
+      302,
+      303,
+      338,
+      343,
+      356,
+      394
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Abadango",
+    "type": "Cluster",
+    "dimension": "unknown",
+    "created": "2017-11-10T13:06:38.182Z",
+    "residentIds": [
+      6
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Citadel of Ricks",
+    "type": "Space station",
+    "dimension": "unknown",
+    "created": "2017-11-10T13:08:13.191Z",
+    "residentIds": [
+      1,
+      2,
+      8,
+      14,
+      15,
+      18,
+      21,
+      22,
+      27,
+      42,
+      43,
+      44,
+      48,
+      53,
+      56,
+      61,
+      69,
+      72,
+      73,
+      74,
+      77,
+      78,
+      85,
+      86,
+      95,
+      118,
+      119,
+      123,
+      135,
+      143,
+      152,
+      164,
+      165,
+      187,
+      200,
+      206,
+      209,
+      220,
+      229,
+      231,
+      235,
+      267,
+      278,
+      281,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      291,
+      295,
+      298,
+      299,
+      322,
+      325,
+      328,
+      330,
+      345,
+      359,
+      366,
+      378,
+      385,
+      392,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      810,
+      811,
+      812,
+      818,
+      819,
+      820
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Worldender's lair",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-11-10T13:08:20.569Z",
+    "residentIds": [
+      10,
+      81,
+      208,
+      226,
+      340,
+      362,
+      375,
+      382,
+      395
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Anatomy Park",
+    "type": "Microverse",
+    "dimension": "Dimension C-137",
+    "created": "2017-11-10T13:08:46.060Z",
+    "residentIds": [
+      12,
+      17,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      108,
+      268,
+      300
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Interdimensional Cable",
+    "type": "TV",
+    "dimension": "unknown",
+    "created": "2017-11-10T13:09:09.102Z",
+    "residentIds": [
+      20,
+      28,
+      29,
+      34,
+      49,
+      51,
+      54,
+      121,
+      126,
+      129,
+      134,
+      136,
+      145,
+      157,
+      173,
+      184,
+      205,
+      207,
+      214,
+      222,
+      223,
+      224,
+      225,
+      250,
+      254,
+      260,
+      264,
+      266,
+      275,
+      277,
+      279,
+      312,
+      314,
+      315,
+      316,
+      317,
+      318,
+      334,
+      351,
+      358,
+      367,
+      370,
+      373,
+      403,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      457,
+      458,
+      459,
+      709,
+      711
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Immortality Field Resort",
+    "type": "Resort",
+    "dimension": "unknown",
+    "created": "2017-11-10T13:09:17.136Z",
+    "residentIds": [
+      23,
+      204,
+      320
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Post-Apocalyptic Earth",
+    "type": "Planet",
+    "dimension": "Post-Apocalyptic Dimension",
+    "created": "2017-11-10T13:09:22.551Z",
+    "residentIds": [
+      25,
+      52,
+      68,
+      110,
+      111,
+      140,
+      156,
+      228,
+      323,
+      342
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Purge Planet",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-11-10T13:09:29.566Z",
+    "residentIds": [
+      26,
+      139,
+      202,
+      273
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Venzenulon 7",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-11-18T11:21:51.643Z",
+    "residentIds": [
+      33
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Bepis 9",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-11-18T11:26:03.325Z",
+    "residentIds": [
+      35
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Cronenberg Earth",
+    "type": "Planet",
+    "dimension": "Cronenberg Dimension",
+    "created": "2017-11-18T11:29:27.857Z"
+  },
+  {
+    "id": 13,
+    "name": "Nuptia 4",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-11-18T11:30:29.780Z",
+    "residentIds": [
+      40,
+      55,
+      131,
+      132,
+      146,
+      148,
+      163,
+      178,
+      310,
+      386,
+      387
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Giant's Town",
+    "type": "Fantasy town",
+    "dimension": "Fantasy Dimension",
+    "created": "2017-11-18T11:31:15.248Z",
+    "residentIds": [
+      89,
+      399,
+      400
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Bird World",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-11-18T11:32:26.752Z"
+  },
+  {
+    "id": 16,
+    "name": "St. Gloopy Noops Hospital",
+    "type": "Space station",
+    "dimension": "unknown",
+    "created": "2017-11-18T11:43:20.075Z",
+    "residentIds": [
+      105,
+      263,
+      321,
+      383,
+      384,
+      454,
+      455,
+      456,
+      460
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Earth (5-126)",
+    "type": "Planet",
+    "dimension": "Dimension 5-126",
+    "created": "2017-11-18T11:41:08.486Z"
+  },
+  {
+    "id": 18,
+    "name": "Mr. Goldenfold's dream",
+    "type": "Dream",
+    "dimension": "Dimension C-137",
+    "created": "2017-11-18T11:46:22.933Z",
+    "residentIds": [
+      63,
+      80,
+      221,
+      246,
+      304,
+      305,
+      306,
+      396
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Gromflom Prime",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-11-18T11:39:52.165Z"
   },
   {
     "id": 20,
     "name": "Earth (Replacement Dimension)",
     "type": "Planet",
     "dimension": "Replacement Dimension",
-    "created": "2017-11-10T12:05:00Z",
+    "created": "2017-11-18T19:33:01.173Z",
     "residentIds": [
-      1,
-      2
+      3,
+      4,
+      5,
+      9,
+      11,
+      13,
+      16,
+      31,
+      32,
+      50,
+      58,
+      59,
+      64,
+      66,
+      76,
+      88,
+      103,
+      107,
+      109,
+      113,
+      115,
+      124,
+      128,
+      137,
+      138,
+      141,
+      147,
+      149,
+      151,
+      154,
+      166,
+      167,
+      170,
+      171,
+      172,
+      180,
+      181,
+      182,
+      185,
+      189,
+      190,
+      203,
+      210,
+      217,
+      218,
+      219,
+      227,
+      230,
+      233,
+      234,
+      236,
+      237,
+      240,
+      241,
+      243,
+      244,
+      245,
+      248,
+      251,
+      255,
+      259,
+      262,
+      265,
+      272,
+      276,
+      280,
+      292,
+      293,
+      324,
+      326,
+      327,
+      332,
+      335,
+      341,
+      346,
+      347,
+      352,
+      353,
+      354,
+      357,
+      360,
+      361,
+      363,
+      365,
+      374,
+      377,
+      390,
+      391,
+      401,
+      402,
+      405,
+      423,
+      435,
+      437,
+      438,
+      439,
+      440,
+      452,
+      453,
+      467,
+      468,
+      469,
+      471,
+      492,
+      493,
+      497,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      516,
+      517,
+      523,
+      524,
+      526,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      561,
+      562,
+      564,
+      570,
+      575,
+      584,
+      585,
+      586,
+      588,
+      590,
+      591,
+      592,
+      667,
+      672,
+      680,
+      684,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      693,
+      694,
+      695,
+      696,
+      697,
+      698,
+      699,
+      700,
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      710,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717,
+      719,
+      720,
+      721,
+      722,
+      723,
+      724,
+      725,
+      726,
+      727,
+      728,
+      729,
+      730,
+      732,
+      733,
+      734,
+      735,
+      737,
+      738,
+      739,
+      740,
+      741,
+      742,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759,
+      760,
+      761,
+      762,
+      763,
+      764,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774,
+      775,
+      776,
+      777,
+      778,
+      781,
+      786,
+      788,
+      789,
+      790,
+      791,
+      794,
+      800,
+      813,
+      821,
+      826
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Testicle Monster Dimension",
+    "type": "Dimension",
+    "dimension": "Testicle Monster Dimension",
+    "created": "2017-11-18T19:41:01.605Z",
+    "residentIds": [
+      7,
+      436
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Signus 5 Expanse",
+    "type": "unknown",
+    "dimension": "Cromulon Dimension",
+    "created": "2017-11-18T20:27:26.218Z",
+    "residentIds": [
+      24,
+      309
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Earth (C-500A)",
+    "type": "Planet",
+    "dimension": "Dimension C-500A",
+    "created": "2017-11-18T20:58:15.178Z",
+    "residentIds": [
+      37,
+      91,
+      176,
+      183,
+      195
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Rick's Battery Microverse",
+    "type": "Microverse",
+    "dimension": "Replacement Dimension",
+    "created": "2017-11-30T11:02:41.722Z",
+    "residentIds": [
+      65,
+      388
+    ]
+  },
+  {
+    "id": 25,
+    "name": "The Menagerie",
+    "type": "Menagerie",
+    "dimension": "unknown",
+    "created": "2017-11-30T11:13:46.697Z",
+    "residentIds": [
+      67,
+      490,
+      491
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Earth (K-83)",
+    "type": "Planet",
+    "dimension": "Dimension K-83",
+    "created": "2017-11-30T11:41:11.452Z"
+  },
+  {
+    "id": 27,
+    "name": "Hideout Planet",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-11-30T14:18:16.869Z",
+    "residentIds": [
+      79,
+      84
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Unity's Planet",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-11-30T14:28:54.591Z",
+    "residentIds": [
+      90,
+      188,
+      301,
+      336,
+      355,
+      372
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Dorian 5",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-01T11:36:16.463Z",
+    "residentIds": [
+      93,
+      104,
+      198
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Earth (Unknown dimension)",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-12-01T11:49:43.923Z",
+    "residentIds": [
+      822,
+      823,
+      824,
+      825
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Earth (J19ζ7)",
+    "type": "Planet",
+    "dimension": "Dimension J19ζ7",
+    "created": "2017-12-01T12:29:27.976Z"
+  },
+  {
+    "id": 32,
+    "name": "Roy: A Life Well Lived",
+    "type": "Game",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-26T12:46:48.798Z",
+    "residentIds": [
+      106,
+      393,
+      449,
+      450,
+      451
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Eric Stoltz Mask Earth",
+    "type": "Planet",
+    "dimension": "Eric Stoltz Mask Dimension",
+    "created": "2017-12-26T13:43:29.291Z"
+  },
+  {
+    "id": 34,
+    "name": "Earth (Evil Rick's Target Dimension)",
+    "type": "Planet",
+    "dimension": "Evil Rick's Target Dimension",
+    "created": "2017-12-26T15:35:20.499Z",
+    "residentIds": [
+      39,
+      177,
+      232,
+      290,
+      339
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Planet Squanch",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-26T17:51:53.018Z",
+    "residentIds": [
+      47,
+      75,
+      102,
+      194,
+      199,
+      256,
+      261,
+      308,
+      311,
+      331,
+      379
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Glaagablaaga",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-12-26T20:30:45.939Z"
+  },
+  {
+    "id": 37,
+    "name": "Resort Planet",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-12-27T20:02:59.005Z",
+    "residentIds": [
+      142,
+      296,
+      297,
+      319,
+      369
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Interdimensional Customs",
+    "type": "Customs",
+    "dimension": "unknown",
+    "created": "2017-12-29T10:37:48.281Z",
+    "residentIds": [
+      144,
+      158
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Galactic Federation Prison",
+    "type": "Space station",
+    "dimension": "unknown",
+    "created": "2017-12-29T12:02:33.513Z",
+    "residentIds": [
+      150
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Gazorpazorp",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-12-29T12:31:50.313Z",
+    "residentIds": [
+      168,
+      211,
+      376
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Hamster in Butt World",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-12-29T15:27:54.209Z",
+    "residentIds": [
+      153
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Earth (Giant Telepathic Spiders Dimension)",
+    "type": "Planet",
+    "dimension": "Giant Telepathic Spiders Dimension",
+    "created": "2017-12-29T16:03:28.720Z",
+    "residentIds": [
+      159,
+      160
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Alphabetrium",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-29T16:08:47.694Z",
+    "residentIds": [
+      161,
+      162,
+      212,
+      213,
+      253
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Jerryboree",
+    "type": "Daycare",
+    "dimension": "unknown",
+    "created": "2017-12-29T17:50:19.947Z",
+    "residentIds": [
+      174,
+      257,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Krootabulon",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-29T19:26:06.827Z"
+  },
+  {
+    "id": 46,
+    "name": "Zigerion's Base",
+    "type": "Space station",
+    "dimension": "Dimension C-137",
+    "created": "2017-12-29T19:40:07.748Z",
+    "residentIds": [
+      87,
+      191,
+      270,
+      337
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Pluto",
+    "type": "Dwarf planet (Celestial Dwarf)",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-29T19:49:29.228Z",
+    "residentIds": [
+      192,
+      307,
+      419,
+      420,
+      421,
+      422
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Fantasy World",
+    "type": "Planet",
+    "dimension": "Fantasy Dimension",
+    "created": "2017-12-29T19:55:54.672Z",
+    "residentIds": [
+      41,
+      193,
+      238,
+      333
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Zeep Xanflorp's Miniverse",
+    "type": "Miniverse",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-29T19:58:44.675Z",
+    "residentIds": [
+      348
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Kyle's Teenyverse",
+    "type": "Teenyverse",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-30T12:36:19.730Z",
+    "residentIds": [
+      197,
+      364
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Larva Alien's Planet",
+    "type": "Planet",
+    "dimension": "Unknown dimension",
+    "created": "2017-12-30T12:48:19.312Z"
+  },
+  {
+    "id": 52,
+    "name": "Earth (K-22)",
+    "type": "Planet",
+    "dimension": "Dimension K-22",
+    "created": "2017-12-30T16:33:49.507Z"
+  },
+  {
+    "id": 53,
+    "name": "Mr. Meeseeks Box",
+    "type": "Box",
+    "dimension": "unknown",
+    "created": "2017-12-30T17:52:12.217Z"
+  },
+  {
+    "id": 54,
+    "name": "Vindicator's Base",
+    "type": "Spacecraft",
+    "dimension": "unknown",
+    "created": "2017-12-31T12:57:37.824Z",
+    "residentIds": [
+      252
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Pawn Shop Planet",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-31T13:30:33.579Z",
+    "residentIds": [
+      258
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Mega Gargantuan Kingdom",
+    "type": "Microverse",
+    "dimension": "Replacement Dimension",
+    "created": "2017-12-31T14:01:44.921Z",
+    "residentIds": [
+      269
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Gear World",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2017-12-31T19:21:17.276Z",
+    "residentIds": [
+      282,
+      447,
+      448
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Earth (D-99)",
+    "type": "Planet",
+    "dimension": "Dimension D-99",
+    "created": "2017-12-31T19:49:55.109Z"
+  },
+  {
+    "id": 59,
+    "name": "Earth (D716)",
+    "type": "Planet",
+    "dimension": "Dimension D716",
+    "created": "2017-12-31T19:51:33.170Z"
+  },
+  {
+    "id": 60,
+    "name": "Earth (D716-B)",
+    "type": "Planet",
+    "dimension": "Dimension D716-B",
+    "created": "2017-12-31T19:55:25.026Z"
+  },
+  {
+    "id": 61,
+    "name": "Earth (D716-C)",
+    "type": "Planet",
+    "dimension": "Dimension D716-C",
+    "created": "2017-12-31T19:57:36.468Z"
+  },
+  {
+    "id": 62,
+    "name": "Earth (J-22)",
+    "type": "Planet",
+    "dimension": "Dimension J-22",
+    "created": "2017-12-31T20:16:52.263Z"
+  },
+  {
+    "id": 63,
+    "name": "Froopyland",
+    "type": "Artificially generated world",
+    "dimension": "Replacement Dimension",
+    "created": "2018-01-10T17:55:14.227Z",
+    "residentIds": [
+      350
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Detoxifier",
+    "type": "Machine",
+    "dimension": "Replacement Dimension",
+    "created": "2018-01-10T18:20:41.627Z"
+  },
+  {
+    "id": 65,
+    "name": "Trunk World",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2018-01-10T19:03:13.484Z"
+  },
+  {
+    "id": 66,
+    "name": "Plopstar",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2018-01-10T19:56:57.717Z",
+    "residentIds": [
+      371
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Blips and Chitz",
+    "type": "Arcade",
+    "dimension": "Replacement Dimension",
+    "created": "2018-01-21T19:01:19.496Z"
+  },
+  {
+    "id": 68,
+    "name": "Girvonesk",
+    "type": "unknown",
+    "dimension": "unknown",
+    "created": "2018-04-15T16:39:38.598Z"
+  },
+  {
+    "id": 69,
+    "name": "Earth (C-35)",
+    "type": "Planet",
+    "dimension": "Dimension C-35",
+    "created": "2018-04-15T16:55:56.212Z"
+  },
+  {
+    "id": 70,
+    "name": "Snuffles' Dream",
+    "type": "Dream",
+    "dimension": "Dimension C-137",
+    "created": "2018-04-15T17:13:54.071Z",
+    "residentIds": [
+      397,
+      398
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Earth (Pizza Dimension)",
+    "type": "Planet",
+    "dimension": "Pizza Dimension",
+    "created": "2018-04-15T17:55:04.478Z",
+    "residentIds": [
+      424,
+      425
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Earth (Phone Dimension)",
+    "type": "Planet",
+    "dimension": "Phone Dimension",
+    "created": "2018-04-15T17:56:09.117Z",
+    "residentIds": [
+      404,
+      427,
+      428
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Greasy Grandma World",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2018-04-16T21:50:20.144Z",
+    "residentIds": [
+      426
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Earth (Chair Dimension)",
+    "type": "Planet",
+    "dimension": "Chair Dimension",
+    "created": "2018-04-16T21:58:24.292Z",
+    "residentIds": [
+      429,
+      430,
+      431,
+      432
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Árboles Mentirosos",
+    "type": "Planet",
+    "dimension": "unknown",
+    "created": "2018-05-01T15:27:20.251Z"
+  },
+  {
+    "id": 76,
+    "name": "Alien Day Spa",
+    "type": "Spa",
+    "dimension": "unknown",
+    "created": "2018-05-22T20:49:01.820Z",
+    "residentIds": [
+      470
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Earth (Fascist Dimension)",
+    "type": "Planet",
+    "dimension": "Fascist Dimension",
+    "created": "2020-05-02T09:39:49.158Z",
+    "residentIds": [
+      242,
+      498,
+      499,
+      500,
+      501,
+      502
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Snake Planet",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T09:47:39.754Z",
+    "residentIds": [
+      313,
+      571,
+      572,
+      573,
+      574,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      587,
+      589
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Forbodulon Prime",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T10:04:05.509Z",
+    "residentIds": [
+      494,
+      495,
+      496
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Earth (Fascist Shrimp Dimension)",
+    "type": "Planet",
+    "dimension": "Fascist Shrimp Dimension",
+    "created": "2020-05-02T11:52:35.156Z",
+    "residentIds": [
+      503,
+      504,
+      505,
+      506
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Earth (Fascist Teddy Bear Dimension)",
+    "type": "Planet",
+    "dimension": "Fascist Teddy Bear Dimension",
+    "created": "2020-05-02T12:16:18.224Z",
+    "residentIds": [
+      507,
+      508
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Earth (Wasp Dimension)",
+    "type": "Planet",
+    "dimension": "Wasp Dimension",
+    "created": "2020-05-02T12:34:19.656Z",
+    "residentIds": [
+      515,
+      518,
+      519,
+      520,
+      521,
+      522
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Monogatron Mothership",
+    "type": "Space station",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T13:10:42.299Z",
+    "residentIds": [
+      525,
+      527,
+      528,
+      533
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Gorgon Quadrant",
+    "type": "Quadrant",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T13:21:49.663Z",
+    "residentIds": [
+      543
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Midland Quasar",
+    "type": "Quasar",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T13:30:41.732Z",
+    "residentIds": [
+      529,
+      530
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Mount Space Everest",
+    "type": "Mount",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T13:34:45.332Z",
+    "residentIds": [
+      531
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Globaflyn",
+    "type": "Liquid",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-02T13:44:54.688Z",
+    "residentIds": [
+      532,
+      542
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Heist-Con",
+    "type": "Convention",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-07T09:07:41.816Z",
+    "residentIds": [
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551,
+      552,
+      553
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Heistotron Base",
+    "type": "Space station",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-07T10:11:40.632Z",
+    "residentIds": [
+      554,
+      555,
+      556,
+      557,
+      558
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Mount Olympus",
+    "type": "Mount",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-07T10:19:34.206Z"
+  },
+  {
+    "id": 91,
+    "name": "Plitzville Montana",
+    "type": "Woods",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-07T10:23:07.595Z"
+  },
+  {
+    "id": 92,
+    "name": "Earth (Tusk Dimension)",
+    "type": "Planet",
+    "dimension": "Tusk Dimension",
+    "created": "2020-05-07T10:25:11.950Z"
+  },
+  {
+    "id": 93,
+    "name": "Gramuflack",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2020-05-07T10:26:35.591Z",
+    "residentIds": [
+      559,
+      560
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Draygon",
+    "type": "Planet",
+    "dimension": "Magic Dimension",
+    "created": "2020-05-07T11:30:49.963Z",
+    "residentIds": [
+      563,
+      565,
+      566,
+      567,
+      568,
+      569
+    ]
+  },
+  {
+    "id": 95,
+    "name": "New Improved Galactic Federation Quarters",
+    "type": "Space station",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-05T12:42:58.048Z"
+  },
+  {
+    "id": 96,
+    "name": "Story Train",
+    "type": "Diegesis",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-06T09:47:28.216Z",
+    "residentIds": [
+      597,
+      598,
+      599,
+      600,
+      601,
+      606,
+      607,
+      611,
+      612,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      622,
+      623,
+      624,
+      626,
+      627,
+      630,
+      631,
+      632,
+      633,
+      634,
+      637,
+      638
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Non-Diegetic Alternative Reality",
+    "type": "Non-Diegetic Alternative Reality",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-06T09:50:13.771Z",
+    "residentIds": [
+      593
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Tickets Please Guy Nightmare",
+    "type": "Nightmare",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-06T09:52:43.580Z",
+    "residentIds": [
+      594,
+      595,
+      596,
+      605,
+      609,
+      610,
+      639
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Morty’s Story",
+    "type": "Diegesis",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-06T11:42:46.054Z",
+    "residentIds": [
+      602,
+      604,
+      613,
+      621,
+      628,
+      629
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Ricks’s Story",
+    "type": "Diegesis",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-06T11:45:08.782Z",
+    "residentIds": [
+      603,
+      608,
+      614,
+      625,
+      635,
+      636
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Glorzo Asteroid",
+    "type": "Asteroid",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-07T11:28:46.897Z",
+    "residentIds": [
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Alien Acid Plant",
+    "type": "Acid Plant",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-13T10:08:12.986Z",
+    "residentIds": [
+      648,
+      649,
+      650,
+      651
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Merged Universe",
+    "type": "Dimension",
+    "dimension": "Merged Dimension",
+    "created": "2020-08-13T10:16:18.946Z",
+    "residentIds": [
+      652,
+      655,
+      656,
+      657,
+      658,
+      661
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Near-Duplicate Reality",
+    "type": "Reality",
+    "dimension": "Unknown dimension",
+    "created": "2020-08-13T11:15:54.414Z",
+    "residentIds": [
+      653,
+      654,
+      659,
+      660
+    ]
+  },
+  {
+    "id": 105,
+    "name": "NX-5 Planet Remover",
+    "type": "Death Star",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-13T11:35:53.644Z",
+    "residentIds": [
+      344,
+      670,
+      671
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Gaia",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-13T12:00:29.825Z",
+    "residentIds": [
+      662,
+      663,
+      664,
+      665,
+      666
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Defiance's Ship",
+    "type": "Spacecraft",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-13T13:05:33.161Z",
+    "residentIds": [
+      668
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Defiance's Base",
+    "type": "Base",
+    "dimension": "Replacement Dimension",
+    "created": "2020-08-13T13:07:01.192Z",
+    "residentIds": [
+      669
+    ]
+  },
+  {
+    "id": 109,
+    "name": "The Ocean",
+    "type": "Liquid",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-16T11:53:50.571Z"
+  },
+  {
+    "id": 110,
+    "name": "Narnia Dimension",
+    "type": "Dimension",
+    "dimension": "Fantasy Dimension",
+    "created": "2021-10-16T11:59:26.649Z",
+    "residentIds": [
+      673,
+      674,
+      675,
+      676,
+      677,
+      678,
+      679,
+      681,
+      682,
+      683,
+      685
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Elemental Rings",
+    "type": "Elemental Rings",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T09:49:31.948Z"
+  },
+  {
+    "id": 112,
+    "name": "Morglutz",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T09:51:34.413Z",
+    "residentIds": [
+      799
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Ferkus 9",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T09:52:23.219Z",
+    "residentIds": [
+      718,
+      798
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Morty",
+    "type": "Human",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T10:08:24.040Z"
+  },
+  {
+    "id": 115,
+    "name": "Space",
+    "type": "Space",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T11:55:43.920Z",
+    "residentIds": [
+      731,
+      736
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Hell",
+    "type": "Hell",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T12:31:59.067Z",
+    "residentIds": [
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Z. Q. P. D.",
+    "type": "Police Department",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T13:45:50.845Z",
+    "residentIds": [
+      743
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Space Tahoe",
+    "type": "",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T14:03:13.221Z",
+    "residentIds": [
+      751,
+      752
+    ]
+  },
+  {
+    "id": 119,
+    "name": "France",
+    "type": "Country",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-17T14:59:13.494Z"
+  },
+  {
+    "id": 120,
+    "name": "Birdperson's Consciousness",
+    "type": "Consciousness",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-25T09:06:22.109Z",
+    "residentIds": [
+      780,
+      782,
+      783,
+      784,
+      785
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Rick's Consciousness",
+    "type": "Consciousness",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-25T09:12:23.715Z"
+  },
+  {
+    "id": 122,
+    "name": "Avian Planet",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2021-10-26T12:19:52.957Z",
+    "residentIds": [
+      792,
+      793
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Normal Size Bug Dimension",
+    "type": "Dimension",
+    "dimension": "",
+    "created": "2021-11-02T13:03:21.307Z",
+    "residentIds": [
+      795,
+      796
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Slartivart",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2021-11-02T13:07:27.619Z",
+    "residentIds": [
+      797
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Rick and Two Crows Planet",
+    "type": "Planet",
+    "dimension": "Replacement Dimension",
+    "created": "2021-11-02T13:50:55.588Z",
+    "residentIds": [
+      787,
+      808,
+      809
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Rick's Memories",
+    "type": "Memory",
+    "dimension": "",
+    "created": "2021-11-02T15:18:57.987Z",
+    "residentIds": [
+      94,
+      215,
+      274,
+      294,
+      389,
+      779,
+      807,
+      814,
+      815,
+      816,
+      817
     ]
   }
 ]
