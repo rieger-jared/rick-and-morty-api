@@ -7,7 +7,7 @@ run:
 # Build the API binary
 build:
     mkdir -p bin
-    go build -tags swag -o ./bin/api ./cmd/api
+    go build -tags swag -tags netgo -ldflags '-s -w' -o ./bin/api ./cmd/api
 
 # Format source with gofmt (simplify)
 fmt:
