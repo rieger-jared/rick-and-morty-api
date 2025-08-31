@@ -10,6 +10,7 @@ import (
 	characters "rick-and-morty-api/internal/characters"
 	"rick-and-morty-api/internal/data"
 	episodes "rick-and-morty-api/internal/episodes"
+	healthz "rick-and-morty-api/internal/healthz"
 	locations "rick-and-morty-api/internal/locations"
 	ratelimit "rick-and-morty-api/internal/platform/ratelimit"
 
@@ -20,6 +21,7 @@ func newRouter() *gin.Engine {
 	gin.SetMode(gin.TestMode)
 	r := gin.New()
 	r.Use(gin.Recovery())
+	healthz.Mount(r)
 	characters.Mount(r)
 	locations.Mount(r)
 	episodes.Mount(r)
@@ -298,5 +300,16 @@ func TestAPIRateLimiterCharactersList(t *testing.T) {
 	w3 := doReqRL(r, "/api/v1/characters")
 	if w3.Code != http.StatusTooManyRequests {
 		t.Fatalf("expected 429 on third request, got %d", w3.Code)
+	}
+}
+
+func TestHealthz(t *testing.T) {
+	r := newRouter()
+	w := doReq(r, http.MethodGet, "/healthz", nil)
+	if w.Code != http.StatusOK {
+		t.Fatalf("expected 200, got %d", w.Code)
+	}
+	if got := strings.TrimSpace(w.Body.String()); !strings.Contains(got, "ok") {
+		t.Fatalf("expected body to contain 'ok', got %q", got)
 	}
 }

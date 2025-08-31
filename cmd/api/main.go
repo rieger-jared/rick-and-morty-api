@@ -10,6 +10,7 @@ import (
 	docs "rick-and-morty-api/docs"
 	characters "rick-and-morty-api/internal/characters"
 	episodes "rick-and-morty-api/internal/episodes"
+	healthz "rick-and-morty-api/internal/healthz"
 	locations "rick-and-morty-api/internal/locations"
 	"rick-and-morty-api/internal/platform/ratelimit"
 
@@ -23,6 +24,9 @@ func main() {
 
 	// Global rate limit for API: ~120 req/min (2 tokens/sec), burst 60
 	r.Use(ratelimit.RateLimit(2.0, 60.0, "/api/v1"))
+
+	// Liveness/health check
+	healthz.Mount(r)
 
 	docs.SwaggerInfo.BasePath = "/api/v1"
 
