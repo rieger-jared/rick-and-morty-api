@@ -23,3 +23,7 @@ tidy:
 # Run tests (none yet, but keeps habit)
 test:
     go test -json ./... | tparse
+
+# Fetch latest data and write embedded JSON
+sync:
+    go run ./cmd/sync -out internal/data
