@@ -153,6 +153,7 @@ func fetchAllCharacters() ([]data.Character, error) {
 				Name:       c.Name,
 				Status:     c.Status,
 				Species:    c.Species,
+				Image:      c.Image,
 				Gender:     c.Gender,
 				OriginID:   originIDPtr,
 				LocationID: locationIDPtr,
