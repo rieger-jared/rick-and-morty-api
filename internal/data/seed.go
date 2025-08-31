@@ -22,9 +22,11 @@ type Character struct {
 	Name       string  `json:"name"`
 	Status     string  `json:"status"`
 	Species    string  `json:"species"`
+	Type       string  `json:"type"`
 	Gender     string  `json:"gender"`
 	OriginID   *int64  `json:"originId,omitempty"`
 	LocationID *int64  `json:"locationId,omitempty"`
+	Image      string  `json:"image"`
 	EpisodeIDs []int64 `json:"episodeIds,omitempty"`
 	Created    string  `json:"created"`
 }

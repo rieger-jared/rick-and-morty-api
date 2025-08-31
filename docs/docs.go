@@ -368,6 +368,9 @@ const docTemplate = `{
                 "id": {
                     "type": "integer"
                 },
+                "image": {
+                    "type": "string"
+                },
                 "locationId": {
                     "type": "integer"
                 },
@@ -381,6 +384,9 @@ const docTemplate = `{
                     "type": "string"
                 },
                 "status": {
+                    "type": "string"
+                },
+                "type": {
                     "type": "string"
                 }
             }
