@@ -1,0 +1,301 @@
+basePath: /
+definitions:
+  data.Character:
+    properties:
+      created:
+        type: string
+      episodeIds:
+        items:
+          type: integer
+        type: array
+      gender:
+        type: string
+      id:
+        type: integer
+      locationId:
+        type: integer
+      name:
+        type: string
+      originId:
+        type: integer
+      species:
+        type: string
+      status:
+        type: string
+    type: object
+  data.Episode:
+    properties:
+      airDate:
+        type: string
+      characterIds:
+        items:
+          type: integer
+        type: array
+      created:
+        type: string
+      episode:
+        type: string
+      id:
+        type: integer
+      name:
+        type: string
+    type: object
+  data.Location:
+    properties:
+      created:
+        type: string
+      dimension:
+        type: string
+      id:
+        type: integer
+      name:
+        type: string
+      type:
+        type: string
+    type: object
+  httpx.Problem:
+    properties:
+      detail:
+        type: string
+      status:
+        type: integer
+      title:
+        type: string
+      type:
+        type: string
+    type: object
+info:
+  contact: {}
+  description: Read-only demo REST API using Gin with embedded JSON data.
+  title: Rick and Morty Demo API
+  version: "1.0"
+paths:
+  /api/v1/characters:
+    get:
+      description: Read-only list of characters with pagination and filtering
+      parameters:
+      - default: 0
+        description: Offset
+        in: query
+        name: offset
+        type: integer
+      - default: 20
+        description: Page size
+        in: query
+        maximum: 100
+        minimum: 1
+        name: limit
+        type: integer
+      - description: Exact name match
+        in: query
+        name: name
+        type: string
+      - description: Status filter
+        in: query
+        name: status
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          headers:
+            Cache-Control:
+              description: Cache policy
+              type: string
+            ETag:
+              description: Weak ETag for response variant
+              type: string
+            Link:
+              description: RFC 8288 pagination links
+              type: string
+          schema:
+            items:
+              $ref: '#/definitions/data.Character'
+            type: array
+      summary: List characters
+      tags:
+      - Characters
+  /api/v1/characters/{id}:
+    get:
+      description: Get character by ID. Optional enrichment for location name.
+      parameters:
+      - description: Character ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Optional enrichment
+        enum:
+        - location
+        in: query
+        name: include
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          headers:
+            Cache-Control:
+              description: Cache policy
+              type: string
+            ETag:
+              description: Weak ETag for entity
+              type: string
+          schema:
+            $ref: '#/definitions/data.Character'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/httpx.Problem'
+      summary: Get character
+      tags:
+      - Characters
+  /api/v1/episodes:
+    get:
+      description: Read-only list of episodes with pagination and filtering
+      parameters:
+      - default: 0
+        description: Offset
+        in: query
+        name: offset
+        type: integer
+      - default: 20
+        description: Page size
+        in: query
+        maximum: 100
+        minimum: 1
+        name: limit
+        type: integer
+      - description: Exact name match
+        in: query
+        name: name
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          headers:
+            Cache-Control:
+              description: Cache policy
+              type: string
+            ETag:
+              description: Weak ETag for response variant
+              type: string
+            Link:
+              description: RFC 8288 pagination links
+              type: string
+          schema:
+            items:
+              $ref: '#/definitions/data.Episode'
+            type: array
+      summary: List episodes
+      tags:
+      - Episodes
+  /api/v1/episodes/{id}:
+    get:
+      description: Get episode by ID.
+      parameters:
+      - description: Episode ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          headers:
+            Cache-Control:
+              description: Cache policy
+              type: string
+            ETag:
+              description: Weak ETag for entity
+              type: string
+          schema:
+            $ref: '#/definitions/data.Episode'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/httpx.Problem'
+      summary: Get episode
+      tags:
+      - Episodes
+  /api/v1/locations:
+    get:
+      description: Read-only list of locations with pagination and filtering
+      parameters:
+      - default: 0
+        description: Offset
+        in: query
+        name: offset
+        type: integer
+      - default: 20
+        description: Page size
+        in: query
+        maximum: 100
+        minimum: 1
+        name: limit
+        type: integer
+      - description: Exact name match
+        in: query
+        name: name
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          headers:
+            Cache-Control:
+              description: Cache policy
+              type: string
+            ETag:
+              description: Weak ETag for response variant
+              type: string
+            Link:
+              description: RFC 8288 pagination links
+              type: string
+          schema:
+            items:
+              $ref: '#/definitions/data.Location'
+            type: array
+      summary: List locations
+      tags:
+      - Locations
+  /api/v1/locations/{id}:
+    get:
+      description: Get location by ID.
+      parameters:
+      - description: Location ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          headers:
+            Cache-Control:
+              description: Cache policy
+              type: string
+            ETag:
+              description: Weak ETag for entity
+              type: string
+          schema:
+            $ref: '#/definitions/data.Location'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/httpx.Problem'
+      summary: Get location
+      tags:
+      - Locations
+schemes:
+- http
+swagger: "2.0"

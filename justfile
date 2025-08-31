@@ -2,22 +2,24 @@ default: run
 
 # Run the API server
 run:
-	go run ./cmd/api
+    go run -tags swag ./cmd/api
 
 # Build the API binary
 build:
-	mkdir -p bin
-	go build -o ./bin/api ./cmd/api
+    mkdir -p bin
+    go build -tags swag -o ./bin/api ./cmd/api
 
 # Format source with gofmt (simplify)
 fmt:
-	gofmt -s -w .
+    gofmt -s -w .
+
+swagger:
+    swag init -g ./cmd/api/main.go
 
 # Tidy module deps
 tidy:
-	go mod tidy
+    go mod tidy
 
 # Run tests (none yet, but keeps habit)
 test:
-	go test -json ./... | tparse
-
+    go test -json ./... | tparse
