@@ -11,7 +11,10 @@
     "name": "Earth (Replacement Dimension)",
     "type": "Planet",
     "dimension": "Replacement Dimension",
-    "created": "2017-11-10T12:05:00Z"
+    "created": "2017-11-10T12:05:00Z",
+    "residentIds": [
+      1,
+      2
+    ]
   }
 ]
-

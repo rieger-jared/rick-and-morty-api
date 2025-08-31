@@ -50,6 +50,10 @@ definitions:
         type: integer
       name:
         type: string
+      residentIds:
+        items:
+          type: integer
+        type: array
       type:
         type: string
     type: object

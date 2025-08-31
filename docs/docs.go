@@ -426,6 +426,12 @@ const docTemplate = `{
                 "name": {
                     "type": "string"
                 },
+                "residentIds": {
+                    "type": "array",
+                    "items": {
+                        "type": "integer"
+                    }
+                },
                 "type": {
                     "type": "string"
                 }

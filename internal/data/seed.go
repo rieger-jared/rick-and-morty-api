@@ -30,11 +30,12 @@ type Character struct {
 }
 
 type Location struct {
-	ID        int64  `json:"id"`
-	Name      string `json:"name"`
-	Type      string `json:"type"`
-	Dimension string `json:"dimension"`
-	Created   string `json:"created"`
+	ID          int64   `json:"id"`
+	Name        string  `json:"name"`
+	Type        string  `json:"type"`
+	Dimension   string  `json:"dimension"`
+	Created     string  `json:"created"`
+	ResidentIDs []int64 `json:"residentIds,omitempty"`
 }
 
 type Episode struct {
@@ -67,9 +68,27 @@ func init() {
 	must(json.Unmarshal(locationsJSON, &locations))
 	must(json.Unmarshal(episodesJSON, &episodes))
 
+	// index characters
 	for _, c := range characters {
 		charIndex[c.ID] = c
 	}
+
+	// derive residentIds for each location from character.locationId
+	residByLoc := map[int64][]int64{}
+	for _, c := range characters {
+		if c.LocationID != nil {
+			residByLoc[*c.LocationID] = append(residByLoc[*c.LocationID], c.ID)
+		}
+	}
+
+	// populate residentIds onto locations slice
+	for i := range locations {
+		if ids, ok := residByLoc[locations[i].ID]; ok {
+			locations[i].ResidentIDs = ids
+		}
+	}
+
+	// build indices for locations and episodes
 	for _, l := range locations {
 		locIndex[l.ID] = l
 	}
