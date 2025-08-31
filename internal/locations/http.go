@@ -11,9 +11,9 @@ import (
 )
 
 func Mount(r *gin.Engine) {
-    g := r.Group("/api/v1/locations")
-    g.GET("", list)
-    g.GET("/:id", get)
+	g := r.Group("/api/v1/locations")
+	g.GET("", list)
+	g.GET("/:id", get)
 }
 
 // list godoc
@@ -30,9 +30,9 @@ func Mount(r *gin.Engine) {
 // @Header 200 {string} Cache-Control "Cache policy"
 // @Router /api/v1/locations [get]
 func list(c *gin.Context) {
-    offset := httpx.ParseInt(c.Query("offset"), 0)
-    limit := httpx.Clamp(httpx.ParseInt(c.Query("limit"), 20), 1, 100)
-    name := c.Query("name")
+	offset := httpx.ParseInt(c.Query("offset"), 0)
+	limit := httpx.Clamp(httpx.ParseInt(c.Query("limit"), 20), 1, 100)
+	name := c.Query("name")
 
 	items, total := data.ListLocations(offset, limit, name)
 	httpx.SetPageLinks(c.Writer, "/api/v1/locations", offset, limit, total, c.Request.URL.Query())
@@ -53,7 +53,7 @@ func list(c *gin.Context) {
 // @Failure 404 {object} httpx.Problem
 // @Router /api/v1/locations/{id} [get]
 func get(c *gin.Context) {
-    id, _ := strconv.ParseInt(c.Param("id"), 10, 64)
+	id, _ := strconv.ParseInt(c.Param("id"), 10, 64)
 
 	loc, ok := data.GetLocation(id)
 	if !ok {
@@ -69,5 +69,5 @@ func get(c *gin.Context) {
 
 	c.Header("ETag", et)
 	c.Header("Cache-Control", "public, max-age=60")
-    c.JSON(http.StatusOK, loc)
+	c.JSON(http.StatusOK, loc)
 }
