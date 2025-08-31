@@ -7,11 +7,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gin-gonic/gin"
 	characters "rick-and-morty-api/internal/characters"
 	"rick-and-morty-api/internal/data"
 	episodes "rick-and-morty-api/internal/episodes"
 	locations "rick-and-morty-api/internal/locations"
+	ratelimit "rick-and-morty-api/internal/platform/ratelimit"
+
+	"github.com/gin-gonic/gin"
 )
 
 func newRouter() *gin.Engine {
@@ -259,5 +261,42 @@ func TestEpisodeGetETagAndConditional(t *testing.T) {
 	w2 := doReq(r, http.MethodGet, "/api/v1/episodes/1", map[string]string{"If-None-Match": et})
 	if w2.Code != http.StatusNotModified {
 		t.Fatalf("expected 304, got %d", w2.Code)
+	}
+}
+
+func newRateLimitedAPIRouter() *gin.Engine {
+	gin.SetMode(gin.TestMode)
+	r := gin.New()
+	r.Use(gin.Recovery())
+	// Tight limiter for test: burst=2, rate=0 means two allowed immediately, then 429
+	r.Use(ratelimit.RateLimit(0.0, 2.0, "/api/v1"))
+	characters.Mount(r)
+	locations.Mount(r)
+	episodes.Mount(r)
+	return r
+}
+
+func doReqRL(r *gin.Engine, path string) *httptest.ResponseRecorder {
+	req := httptest.NewRequest(http.MethodGet, path, nil)
+	w := httptest.NewRecorder()
+	r.ServeHTTP(w, req)
+	return w
+}
+
+// Verifies rate limiting behavior at the API level for /api/v1 endpoints.
+func TestAPIRateLimiterCharactersList(t *testing.T) {
+	r := newRateLimitedAPIRouter()
+
+	w1 := doReqRL(r, "/api/v1/characters")
+	if w1.Code != http.StatusOK {
+		t.Fatalf("expected 200 on first request, got %d", w1.Code)
+	}
+	w2 := doReqRL(r, "/api/v1/characters")
+	if w2.Code != http.StatusOK {
+		t.Fatalf("expected 200 on second request, got %d", w2.Code)
+	}
+	w3 := doReqRL(r, "/api/v1/characters")
+	if w3.Code != http.StatusTooManyRequests {
+		t.Fatalf("expected 429 on third request, got %d", w3.Code)
 	}
 }

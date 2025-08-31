@@ -11,6 +11,7 @@ import (
 	characters "rick-and-morty-api/internal/characters"
 	episodes "rick-and-morty-api/internal/episodes"
 	locations "rick-and-morty-api/internal/locations"
+	"rick-and-morty-api/internal/platform/ratelimit"
 
 	"github.com/gin-gonic/gin"
 	swaggerfiles "github.com/swaggo/files"
@@ -19,6 +20,9 @@ import (
 
 func main() {
 	r := gin.Default()
+
+	// Global rate limit for API: ~120 req/min (2 tokens/sec), burst 60
+	r.Use(ratelimit.RateLimit(2.0, 60.0, "/api/v1"))
 
 	docs.SwaggerInfo.BasePath = "/api/v1"
 
